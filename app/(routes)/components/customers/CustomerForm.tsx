@@ -188,7 +188,7 @@ export default function CustomerForm({
       }, 1000);
     }
   }, [formState, router, mode]);
-
+  console.log(role);
   return (
     <>
       {/* Notification Toast */}
